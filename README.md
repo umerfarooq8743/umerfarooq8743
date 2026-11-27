@@ -212,8 +212,7 @@ At work I build across the full stack of **WinqoHub**, an AI-powered order manag
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=umerfarooq8743&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umerfarooq8743&layout=compact&hide_border=true&bg_color=0B1020&title_color=F97316&text_color=CBD5E1" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=umerfarooq8743&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="GitHub stats"/>
 
 <img width="96%" src="https://streak-stats.demolab.com/?user=umerfarooq8743&hide_border=true&background=0B1020&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=1F2937" alt="Contribution streak"/>
 
