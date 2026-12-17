@@ -194,11 +194,13 @@ At work I build across the full stack of **WinqoHub**, an AI-powered order manag
 </table>
 
 <details>
-<summary><b>➕ More work: Splendid Accounts · NurseNova · Mounties · WinQo</b></summary>
+<summary><b>➕ More work: EduNexus · Veylora · Splendid Accounts · NurseNova · Mounties · WinQo</b></summary>
 <br/>
 
 | Project | What it is | Stack | |
 | :--- | :--- | :--- | :---: |
+| **EduNexus** | Secure ERP for single and multi-campus schools: admissions, academics, fees, HR and finance with role-based access | TypeScript | [Repo](https://github.com/umerfarooq8743/EduNexus) |
+| **Veylora** | Multi-business commerce platform where home chefs, restaurants and grocery stores each run their own storefront and dashboard | JavaScript | [Repo](https://github.com/umerfarooq8743/Veylora) |
 | **Splendid Accounts** | Cloud ERP for PK, KSA &amp; MY: invoices, POS, inventory, CRM, P&amp;L, RBAC | Angular, RxJS, Syncfusion | [Case study](https://dev-umerfarooq.vercel.app/#work/splendid-accounts) |
 | **NurseNova** | Family health app: profiles, records, reminders, nearby-doctor search | Angular, Node.js, MySQL | [Case study](https://dev-umerfarooq.vercel.app/#work/nursenova) |
 | **Mounties** | Venue booking for an Australian client with Stripe deposits | Angular, ASP.NET Core, SQL Server | [Case study](https://dev-umerfarooq.vercel.app/#work/mounties) |
@@ -208,11 +210,29 @@ At work I build across the full stack of **WinqoHub**, an AI-powered order manag
 
 <br/>
 
+## 📂 Public Repositories
+
+<div align="center">
+
+<a href="https://github.com/umerfarooq8743/EduNexus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umerfarooq8743&repo=EduNexus&hide_border=true&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="EduNexus"/></a>
+<a href="https://github.com/umerfarooq8743/Veylora"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umerfarooq8743&repo=Veylora&hide_border=true&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="Veylora"/></a>
+<a href="https://github.com/umerfarooq8743/Portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umerfarooq8743&repo=Portfolio&hide_border=true&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="Portfolio"/></a>
+<a href="https://github.com/umerfarooq8743/vantra-erp-site"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umerfarooq8743&repo=vantra-erp-site&hide_border=true&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="Vantra ERP site"/></a>
+<a href="https://github.com/umerfarooq8743/manifest-erp-site"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umerfarooq8743&repo=manifest-erp-site&hide_border=true&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="Manifest ERP site"/></a>
+<a href="https://github.com/umerfarooq8743/atelier-one-site"><img src="https://github-readme-stats.vercel.app/api/pin/?username=umerfarooq8743&repo=atelier-one-site&hide_border=true&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="Atelier One site"/></a>
+
+<sub>The ERP products themselves are private client and commercial work. These repos are their public marketing sites and showcases.</sub>
+
+</div>
+
+<br/>
+
 ## 📈 GitHub Activity
 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=umerfarooq8743&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1020&title_color=F97316&icon_color=F97316&text_color=CBD5E1" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umerfarooq8743&layout=compact&hide_border=true&bg_color=0B1020&title_color=F97316&text_color=CBD5E1" alt="Top languages"/>
 
 <img width="96%" src="https://streak-stats.demolab.com/?user=umerfarooq8743&hide_border=true&background=0B1020&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&stroke=1F2937" alt="Contribution streak"/>
 
